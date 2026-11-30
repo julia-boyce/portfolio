@@ -30,4 +30,4 @@ I am a marketing and business analytics student at University of Delaware. I enj
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: www.linkedin.com/in/julia-boyce
