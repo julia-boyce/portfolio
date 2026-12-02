@@ -11,7 +11,17 @@
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 I am a marketing and business analytics student at University of Delaware. I enjoy learning about the intersection of analytics and marketing in real-world business settings. After graduation, I will be working as a marketing assistant at Whiting-Turner in Newark, DE!
 
+## My skills
 
+<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
+
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 3 |
+| Python | 2 |
+| Data visualization | 2 |
+| Machine learning | 1 |
+| Presenting to a team | 1 |
 
 ## My projects
 
