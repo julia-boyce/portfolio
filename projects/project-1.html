@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting Which Customers Will Leave | Julia Boyce</title>
+<meta name="description" content="Project by Julia Boyce: a decision tree in Python that predicts which SignalBay Wireless customers are likely to cancel.">
+<style>
+:root{
+  --bg:#f5f8f9;
+  --surface:#ffffff;
+  --ink:#1c2b36;
+  --muted:#53656f;
+  --line:#dbe4e8;
+  --brand:#24566b;
+  --brand-dark:#183d4d;
+  --tint:#e3eff2;
+  --on-brand:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121c22;
+    --surface:#1a2830;
+    --ink:#e8eff2;
+    --muted:#a2b4bd;
+    --line:#2b3e48;
+    --brand:#7fc0d6;
+    --brand-dark:#a8d6e6;
+    --tint:#21363f;
+    --on-brand:#0f1a20;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;
+  font-size:1.0625rem;
+}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+
+/* Header */
+header{
+  background:var(--brand-dark);
+  color:#fff;
+  padding:1.5rem 0 3rem;
+}
+@media (prefers-color-scheme:dark){header{background:#0d161b;color:#e8eff2}}
+.back{
+  display:inline-block;
+  color:#d3e4eb;
+  text-decoration:none;
+  font-weight:600;
+  margin-bottom:2rem;
+  padding:.25rem 0;
+}
+.back:hover{color:#fff;text-decoration:underline}
+:focus-visible.back,.back:focus-visible{outline-color:#fff}
+h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600;
+  font-size:clamp(2.1rem,6vw,3.2rem);
+  line-height:1.1;
+  margin:0 0 .6rem;
+  letter-spacing:-.01em;
+  max-width:20ch;
+}
+.headline{margin:0;font-size:1.2rem;color:#d3e4eb;max-width:34ch}
+
+/* Cards */
+main{padding:2.75rem 0 0}
+.entry{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:4px solid var(--brand);
+  border-radius:8px;
+  padding:1.1rem 1.25rem;
+  margin-bottom:1rem;
+}
+h2{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600;
+  font-size:1.25rem;
+  margin:0 0 .5rem;
+  color:var(--brand-dark);
+}
+.entry p{margin:0;max-width:65ch}
+
+/* Tags */
+.tags{list-style:none;margin:.25rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{
+  background:var(--tint);
+  color:var(--brand-dark);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.3rem .9rem;
+  font-size:.95rem;
+  font-weight:500;
+}
+
+/* Footer link */
+.more{margin-top:1.75rem}
+.btn{
+  display:inline-block;
+  background:var(--brand);
+  color:var(--on-brand);
+  text-decoration:none;
+  font-weight:600;
+  padding:.8rem 1.5rem;
+  border-radius:8px;
+}
+.btn:hover{background:var(--brand-dark);color:var(--on-brand)}
+footer{margin-top:3rem;padding:1.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+
+@media (max-width:640px){
+  header{padding:1.25rem 0 2.25rem}
+  .back{margin-bottom:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Back to my portfolio</a>
+    <h1>Predicting Which Customers Will Leave</h1>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="entry">
+    <h2>The business question</h2>
+    <p>Which SignalBay Wireless customers are likely to cancel?</p>
+  </section>
+
+  <section class="entry">
+    <h2>The data</h2>
+    <p>2,400 practice customers with their contract, monthly charge and support calls.</p>
+  </section>
+
+  <section class="entry">
+    <h2>What I did</h2>
+    <p>I trained a decision tree in Python to sort customers into “stay” and “leave”.</p>
+  </section>
+
+  <section class="entry">
+    <h2>What I found</h2>
+    <p>Customers on month-to-month contracts who call support often are the most likely to leave.</p>
+  </section>
+
+  <section class="entry">
+    <h2>Why it matters</h2>
+    <p>The company can call these customers first and fix their problems before they cancel.</p>
+  </section>
+
+  <section class="entry">
+    <h2>Tools</h2>
+    <ul class="tags">
+      <li>Python</li><li>pandas</li><li>scikit-learn</li>
+    </ul>
+  </section>
+
+  <div class="more">
+    <a class="btn" href="../index.html">← Back to my portfolio</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">© Julia Boyce</div>
+</footer>
+
+</body>
+</html>
