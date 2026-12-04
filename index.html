@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julia Boyce | Business Analytics Student</title>
+<meta name="description" content="Portfolio of Julia Boyce, a Business Analytics and Marketing student at the University of Delaware seeking a data analyst role.">
+<style>
+:root{
+  --bg:#f5f8f9;
+  --surface:#ffffff;
+  --ink:#1c2b36;
+  --muted:#53656f;
+  --line:#dbe4e8;
+  --brand:#24566b;
+  --brand-dark:#183d4d;
+  --tint:#e3eff2;
+  --on-brand:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121c22;
+    --surface:#1a2830;
+    --ink:#e8eff2;
+    --muted:#a2b4bd;
+    --line:#2b3e48;
+    --brand:#7fc0d6;
+    --brand-dark:#a8d6e6;
+    --tint:#21363f;
+    --on-brand:#0f1a20;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;
+  font-size:1.0625rem;
+}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+
+/* Header */
+header{
+  background:var(--brand-dark);
+  color:#fff;
+  padding:3.5rem 0 3rem;
+}
+@media (prefers-color-scheme:dark){header{background:#0d161b;color:#e8eff2}}
+.hero{display:flex;align-items:center;gap:2.25rem}
+.hero img{
+  width:176px;height:176px;flex:none;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid rgba(255,255,255,.85);
+  background:#cfdde3;
+}
+h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600;
+  font-size:clamp(2.1rem,6vw,3.2rem);
+  line-height:1.1;
+  margin:0 0 .6rem;
+  letter-spacing:-.01em;
+}
+.headline{margin:0;font-size:1.2rem;color:#d3e4eb;max-width:34ch}
+
+/* Sections */
+main section{padding:2.75rem 0 .5rem}
+h2{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:600;
+  font-size:1.65rem;
+  margin:0 0 1.25rem;
+  padding-bottom:.5rem;
+  border-bottom:2px solid var(--line);
+}
+h3{font-size:1.1rem;margin:0}
+p{margin:0 0 1rem}
+.about p{max-width:65ch;font-size:1.1rem}
+
+/* Timeline entries */
+.entry{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:4px solid var(--brand);
+  border-radius:8px;
+  padding:1.1rem 1.25rem;
+  margin-bottom:1rem;
+}
+.entry-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem}
+.role{font-weight:600}
+.dates{color:var(--muted);font-size:.95rem}
+.org{color:var(--muted);margin:.1rem 0 .5rem;font-size:.97rem}
+.entry ul{margin:.4rem 0 0;padding-left:1.15rem}
+.entry li{margin-bottom:.3rem}
+.sub{font-size:1.05rem;color:var(--muted);margin:1.75rem 0 .9rem;font-weight:600}
+
+/* Skills */
+.skill-group{margin-bottom:1.25rem}
+.skill-group h3{font-size:1rem;color:var(--muted);margin-bottom:.6rem}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{
+  background:var(--tint);
+  color:var(--brand-dark);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.3rem .9rem;
+  font-size:.95rem;
+  font-weight:500;
+}
+
+/* Projects */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.card{
+  display:flex;flex-direction:column;justify-content:space-between;
+  min-height:130px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:1.25rem;
+  text-decoration:none;
+  color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.card:hover{border-color:var(--brand);box-shadow:0 4px 14px rgba(36,86,107,.15)}
+.card h3{color:var(--brand-dark)}
+.card span{margin-top:1rem;color:var(--brand);font-weight:600;font-size:.97rem}
+
+/* Contact */
+.btn{
+  display:inline-block;
+  background:var(--brand);
+  color:var(--on-brand);
+  text-decoration:none;
+  font-weight:600;
+  padding:.8rem 1.5rem;
+  border-radius:8px;
+}
+.btn:hover{background:var(--brand-dark);color:var(--on-brand)}
+footer{margin-top:3rem;padding:1.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+
+/* Phones */
+@media (max-width:640px){
+  header{padding:2.5rem 0 2.25rem}
+  .hero{flex-direction:column;text-align:center;gap:1.25rem}
+  .hero img{width:150px;height:150px}
+  .headline{margin:0 auto}
+  .cards{grid-template-columns:1fr}
+  .entry-head{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <img src="https://github.com/user-attachments/assets/ea2709f3-add7-4e6b-9c46-32d1ab2efcad" alt="Portrait of Julia Boyce" width="176" height="176">
+    <div>
+      <h1>Julia Boyce</h1>
+      <p class="headline">Business Analytics and Marketing student seeking a data analyst role</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about" class="about">
+    <h2>About me</h2>
+    <p>I am a Business Analytics and Marketing double major at the University of Delaware, with a 3.9 GPA and six Dean’s List semesters. I have analyzed company data with Excel and Power BI to support internal reporting and business development. I work with Excel, SQL, R, and Python, and I am looking for a data analyst role.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Marketing Intern</h3>
+        <span class="dates">June 2026 – August 2026</span>
+      </div>
+      <p class="org">The Whiting-Turner Contracting Company, Newark, DE</p>
+      <ul>
+        <li>Supported marketing and business development through research, proposal development, and presentation design.</li>
+        <li>Created marketing materials with Adobe InDesign, Illustrator, and PowerPoint.</li>
+        <li>Analyzed company data in Excel and Power BI to support internal reporting and business development.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Customer Service Associate</h3>
+        <span class="dates">June 2025 – March 2026</span>
+      </div>
+      <p class="org">Wawa, Malvern, PA</p>
+      <ul>
+        <li>Worked 25+ hours weekly in a fast-paced environment, preparing food and beverage orders and serving customers.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Marketing Intern</h3>
+        <span class="dates">May 2025 – August 2025</span>
+      </div>
+      <p class="org">Your Part Time Controller, LLC, Philadelphia, PA</p>
+      <ul>
+        <li>Designed 10 social media graphics for LinkedIn, Glassdoor, Instagram, and Facebook.</li>
+        <li>Worked with graphic designers to develop three website graphics supporting company blog content.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Dining Room Server</h3>
+        <span class="dates">March 2022 – March 2025</span>
+      </div>
+      <p class="org">Echo Lake, Malvern, PA</p>
+      <ul>
+        <li>Delivered customer service in a fast-paced dining environment while coordinating orders and managing guest needs.</li>
+      </ul>
+    </article>
+
+    <h3 class="sub">Leadership and activities</h3>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Apparel Chair, UD Club Track and Field Team</h3>
+        <span class="dates">May 2026 – Present</span>
+      </div>
+      <p class="org">Newark, DE</p>
+      <ul>
+        <li>Designed and coordinated team apparel and uniform orders totaling 45+ pieces with Kampus Klothes and BSN Sports.</li>
+        <li>Developed and launched a fall merchandise webstore, selecting products and designs and following UD branding guidelines.</li>
+        <li>Generated $2,873 in merchandise sales across 34 orders and 91 products, raising $273 for the team.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Sprint Team Member, UD Club Track and Field Team</h3>
+        <span class="dates">October 2023 – Present</span>
+      </div>
+      <p class="org">Newark, DE</p>
+      <ul>
+        <li>Attend practices five times weekly, compete in spring track meets, and take part in team events.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">Member, Blue Hen Marketing Club (American Marketing Association)</h3>
+        <span class="dates">August 2023 – Present</span>
+      </div>
+      <p class="org">Newark, DE</p>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">B.S. in Marketing and Business Analytics (Double Major)</h3>
+        <span class="dates">August 2023 – May 2027 (expected)</span>
+      </div>
+      <p class="org">University of Delaware, Lerner College of Business &amp; Economics, Newark, DE</p>
+      <ul>
+        <li>GPA: 3.9/4.0, Dean’s List for 6 semesters.</li>
+        <li>Lerner Scholastic Achievement Junior Panel Awards in Business Analytics and Marketing, April 2025.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="role">High School Diploma</h3>
+        <span class="dates">August 2019 – June 2023</span>
+      </div>
+      <p class="org">Great Valley High School, Malvern, PA</p>
+      <ul>
+        <li>Weighted GPA: 4.223.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-group">
+      <h3>Technical</h3>
+      <ul class="tags">
+        <li>Excel</li><li>Access</li><li>PowerPoint</li><li>Word</li><li>R</li><li>Python</li><li>SQL</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Design</h3>
+      <ul class="tags">
+        <li>Adobe InDesign</li><li>Illustrator</li><li>Photoshop</li><li>After Effects</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My projects</h2>
+    <div class="cards">
+      <a class="card" href="projects/project-1.html">
+        <h3>My first project</h3>
+        <span>View project</span>
+      </a>
+      <a class="card" href="projects/project-2.html">
+        <h3>My second project</h3>
+        <span>View project</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Let’s connect on LinkedIn.</p>
+    <a class="btn" href="https://www.linkedin.com/in/julia-boyce" target="_blank" rel="noopener">LinkedIn: Julia Boyce</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© Julia Boyce</div>
+</footer>
+
+</body>
+</html>
